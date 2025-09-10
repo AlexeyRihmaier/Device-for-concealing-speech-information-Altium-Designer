@@ -1,0 +1,12 @@
+Added Component: Designator=P1(Pic Programming Output)
+Added Pin To Net: NetName=NetDD1_4 Pin=P1-1
+Added Pin To Net: NetName=CHARGE Pin=P1-2
+Added Pin To Net: NetName=GND Pin=P1-3
+Added Pin To Net: NetName=NetDD1_12 Pin=DD1-12
+Added Pin To Net: NetName=NetDD1_12 Pin=P1-5
+Added Net: Name=NetDD1_12
+Added Pin To Net: NetName=NetDD1_13 Pin=DD1-13
+Added Pin To Net: NetName=NetDD1_13 Pin=P1-4
+Added Net: Name=NetDD1_13
+Added Member To Class: ClassName=Sheet1 Member=Component P1 Pic Programming Output
+Added Room: Name=Sheet1
